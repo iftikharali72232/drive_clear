@@ -1,0 +1,230 @@
+@extends('layouts.app')
+
+@section('content')
+    <!-- Hero Section -->
+    <div class="relative min-h-screen flex items-center justify-center pt-24 pb-12 overflow-hidden">
+        <!-- Background Image & Overlay -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1614200187524-dc4b892acf16?q=80&w=2070&auto=format&fit=crop" alt="Premium Auto Care" class="w-full h-full object-cover opacity-80 dark:opacity-40">
+            <div class="absolute inset-0 bg-gradient-to-b from-white/80 via-white/95 to-gray-50 dark:from-[#060913]/80 dark:via-[#060913]/95 dark:to-[#060913]"></div>
+            <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-brand-500/10 via-transparent to-transparent"></div>
+        </div>
+
+        <div class="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col items-center text-center space-y-8" x-data="{ show: false }" x-init="setTimeout(() => show = true, 100)">
+                
+                <!-- Glowing Badge -->
+                <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/50 dark:bg-brand-500/10 border border-brand-500/20 backdrop-blur-md transition-all duration-1000 transform -translate-y-4 opacity-0" :class="{ 'translate-y-0 opacity-100': show }">
+                    <span class="relative flex h-2 w-2">
+                      <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-brand-400 opacity-75"></span>
+                      <span class="relative inline-flex rounded-full h-2 w-2 bg-brand-500"></span>
+                    </span>
+                    <span class="text-xs font-semibold uppercase tracking-widest text-brand-700 dark:text-brand-300">Experience Precision</span>
+                </div>
+
+                <!-- Headline -->
+                <h1 class="text-5xl sm:text-7xl font-extrabold tracking-tighter text-gray-900 dark:text-white transition-all duration-1000 delay-100 transform translate-y-8 opacity-0" :class="{ 'translate-y-0 opacity-100': show }">
+                    THE FUTURE <br class="hidden sm:block" />
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-500 to-cyan-400 filter drop-shadow-[0_0_25px_rgba(16,185,129,0.4)]">OF AUTO CARE</span>
+                </h1>
+                
+                <p class="max-w-2xl text-lg sm:text-xl text-gray-600 dark:text-gray-300 transition-all duration-1000 delay-200 transform translate-y-8 opacity-0" :class="{ 'translate-y-0 opacity-100': show }">
+                    Experience Performance & Unmatched Expertise. We combine state-of-the-art diagnostics with unparalleled expertise to keep your vehicle running like new.
+                </p>
+
+                <!-- CTA Buttons -->
+                <div class="flex flex-col sm:flex-row gap-4 pt-4 transition-all duration-1000 delay-300 transform translate-y-8 opacity-0" :class="{ 'translate-y-0 opacity-100': show }">
+                    <a href="#contact" class="px-8 py-4 rounded-full text-sm font-bold uppercase tracking-wider text-white bg-gradient-to-r from-brand-600 to-brand-500 hover:from-brand-500 hover:to-cyan-400 shadow-[0_0_20px_rgba(16,185,129,0.4)] hover:shadow-[0_0_35px_rgba(16,185,129,0.6)] transition-all transform hover:-translate-y-1">
+                        Get Started
+                    </a>
+                    <a href="#services" class="px-8 py-4 rounded-full text-sm font-bold uppercase tracking-wider text-gray-700 dark:text-white bg-white/50 dark:bg-white/5 backdrop-blur-md border border-gray-200 dark:border-white/10 hover:bg-white dark:hover:bg-white/10 transition-all transform hover:-translate-y-1">
+                        Explore Services
+                    </a>
+                </div>
+            </div>
+
+            <!-- Bento Box Glass Cards - Hero Extension -->
+            <div class="mt-24 grid grid-cols-1 md:grid-cols-3 gap-6 transition-all duration-1000 delay-500 transform translate-y-12 opacity-0" :class="{ 'translate-y-0 opacity-100': show }">
+                
+                <!-- Card 1 -->
+                <div class="group relative p-1 rounded-3xl bg-gradient-to-b from-white/40 to-white/10 dark:from-white/10 dark:to-white/5 hover:from-brand-500/50 hover:to-cyan-500/50 transition-all duration-500">
+                    <div class="absolute inset-0 bg-brand-500/20 blur-2xl rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                    <div class="relative h-full bg-white/60 dark:bg-[#0a0f1c]/80 backdrop-blur-xl rounded-[23px] p-8 border border-white/20 dark:border-white/5 overflow-hidden flex flex-col justify-between">
+                        <div>
+                            <div class="flex justify-between items-start mb-6">
+                                <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-brand-500 to-cyan-400 flex items-center justify-center text-white shadow-lg shadow-brand-500/30">
+                                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z"></path></svg>
+                                </div>
+                                <span class="text-4xl font-black text-black/5 dark:text-white/5 group-hover:text-brand-500/20 transition-colors">1</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-2">Computerized Diagnostics</h3>
+                            <p class="text-sm text-gray-500 dark:text-gray-400">Real-time Scanning & Tuning</p>
+                        </div>
+                        <div class="mt-8 flex items-center text-brand-600 dark:text-brand-400 font-medium text-sm group-hover:translate-x-2 transition-transform">
+                            Learn More 
+                            <svg class="ml-2 w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="group relative p-1 rounded-3xl bg-gradient-to-b from-white/40 to-white/10 dark:from-white/10 dark:to-white/5 hover:from-brand-500/50 hover:to-cyan-500/50 transition-all duration-500">
+                    <div class="absolute inset-0 bg-brand-500/20 blur-2xl rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                    <div class="relative h-full bg-white/60 dark:bg-[#0a0f1c]/80 backdrop-blur-xl rounded-[23px] p-8 border border-white/20 dark:border-white/5 overflow-hidden flex flex-col justify-between">
+                        <div>
+                            <div class="flex justify-between items-start mb-6">
+                                <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-brand-500 to-cyan-400 flex items-center justify-center text-white shadow-lg shadow-brand-500/30">
+                                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                                </div>
+                                <span class="text-4xl font-black text-black/5 dark:text-white/5 group-hover:text-brand-500/20 transition-colors">2</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-2">Advanced Mechanical</h3>
+                            <p class="text-sm text-gray-500 dark:text-gray-400">Suspension Fitting & Alignment</p>
+                        </div>
+                        <div class="mt-8 flex items-center text-brand-600 dark:text-brand-400 font-medium text-sm group-hover:translate-x-2 transition-transform">
+                            Learn More 
+                            <svg class="ml-2 w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="group relative p-1 rounded-3xl bg-gradient-to-b from-white/40 to-white/10 dark:from-white/10 dark:to-white/5 hover:from-brand-500/50 hover:to-cyan-500/50 transition-all duration-500">
+                    <div class="absolute inset-0 bg-brand-500/20 blur-2xl rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                    <div class="relative h-full bg-white/60 dark:bg-[#0a0f1c]/80 backdrop-blur-xl rounded-[23px] p-8 border border-white/20 dark:border-white/5 overflow-hidden flex flex-col justify-between">
+                        <div>
+                            <div class="flex justify-between items-start mb-6">
+                                <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-brand-500 to-cyan-400 flex items-center justify-center text-white shadow-lg shadow-brand-500/30">
+                                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                                </div>
+                                <span class="text-4xl font-black text-black/5 dark:text-white/5 group-hover:text-brand-500/20 transition-colors">3</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-2">Performance Tuning</h3>
+                            <p class="text-sm text-gray-500 dark:text-gray-400">Engine Calibration & ECU Remapping</p>
+                        </div>
+                        <div class="mt-8 flex items-center text-brand-600 dark:text-brand-400 font-medium text-sm group-hover:translate-x-2 transition-transform">
+                            Learn More 
+                            <svg class="ml-2 w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    
+    <div id="services"></div> <!-- Anchor -->
+
+    <!-- Premium Contact Form Section -->
+    <div id="contact" class="relative py-24 bg-white dark:bg-transparent transition-colors duration-500 overflow-hidden">
+        
+        <!-- Decoration -->
+        <div class="absolute top-0 right-0 -mr-20 -mt-20 w-96 h-96 rounded-full bg-brand-500/10 blur-[100px] pointer-events-none"></div>
+        <div class="absolute bottom-0 left-0 -ml-20 -mb-20 w-96 h-96 rounded-full bg-cyan-500/10 blur-[100px] pointer-events-none"></div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-gray-50/50 dark:bg-[#0a0f1c]/80 backdrop-blur-2xl rounded-[2.5rem] border border-gray-200 dark:border-white/5 p-8 md:p-16 shadow-2xl shadow-gray-200/50 dark:shadow-[0_0_50px_rgba(0,0,0,0.5)] overflow-hidden">
+                <div class="grid grid-cols-1 lg:grid-cols-5 gap-16">
+                    
+                    <!-- Left Info -->
+                    <div class="lg:col-span-2 flex flex-col justify-between">
+                        <div>
+                            <h2 class="text-4xl font-extrabold tracking-tighter text-gray-900 dark:text-white mb-6">
+                                Book Your <br />
+                                <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-500 to-cyan-400">Inspection</span>
+                            </h2>
+                            <p class="text-lg text-gray-500 dark:text-gray-400 mb-8">
+                                Need an inspection or repair? Fill out the form and our concierge team will contact you shortly to schedule your appointment.
+                            </p>
+                            
+                            <div class="space-y-6">
+                                <div class="flex items-center gap-4 group cursor-default">
+                                    <div class="w-12 h-12 rounded-full bg-white dark:bg-white/5 border border-gray-100 dark:border-white/10 flex items-center justify-center text-brand-500 group-hover:scale-110 group-hover:bg-brand-500 group-hover:text-white transition-all shadow-sm">
+                                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                                    </div>
+                                    <div>
+                                        <p class="text-sm text-gray-500 dark:text-gray-400 font-medium">Location</p>
+                                        <p class="text-base text-gray-900 dark:text-white font-semibold">Automotive Block, Johar Town, Lahore</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="flex items-center gap-4 group cursor-default">
+                                    <div class="w-12 h-12 rounded-full bg-white dark:bg-white/5 border border-gray-100 dark:border-white/10 flex items-center justify-center text-brand-500 group-hover:scale-110 group-hover:bg-brand-500 group-hover:text-white transition-all shadow-sm">
+                                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                                    </div>
+                                    <div>
+                                        <p class="text-sm text-gray-500 dark:text-gray-400 font-medium">Hotline</p>
+                                        <p class="text-base text-gray-900 dark:text-white font-semibold">+92 300 1234567</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Form -->
+                    <div class="lg:col-span-3">
+                        @if(session('success'))
+                            <div class="mb-8 rounded-2xl bg-brand-500/10 border border-brand-500/20 p-4 flex items-start gap-3 backdrop-blur-md">
+                                <svg class="w-6 h-6 text-brand-500 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                                <p class="text-sm text-brand-700 dark:text-brand-300">{{ session('success') }}</p>
+                            </div>
+                        @endif
+
+                        <form action="{{ route('contact.submit') }}" method="POST" class="space-y-6">
+                            @csrf
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                <div>
+                                    <label for="name" class="block text-xs font-semibold uppercase tracking-wider text-gray-500 dark:text-gray-400 mb-2">Full Name</label>
+                                    <input type="text" name="name" id="name" value="{{ old('name') }}" required 
+                                           class="w-full bg-white/50 dark:bg-black/20 border border-gray-200 dark:border-white/10 rounded-xl px-5 py-4 text-gray-900 dark:text-white placeholder-gray-400 dark:placeholder-gray-600 focus:outline-none focus:ring-2 focus:ring-brand-500/50 focus:border-brand-500 transition-all shadow-sm">
+                                    @error('name') <p class="mt-2 text-xs text-red-500">{{ $message }}</p> @enderror
+                                </div>
+                                <div>
+                                    <label for="mobile" class="block text-xs font-semibold uppercase tracking-wider text-gray-500 dark:text-gray-400 mb-2">Mobile Number</label>
+                                    <input type="tel" name="mobile" id="mobile" value="{{ old('mobile') }}" required 
+                                           class="w-full bg-white/50 dark:bg-black/20 border border-gray-200 dark:border-white/10 rounded-xl px-5 py-4 text-gray-900 dark:text-white placeholder-gray-400 dark:placeholder-gray-600 focus:outline-none focus:ring-2 focus:ring-brand-500/50 focus:border-brand-500 transition-all shadow-sm">
+                                    @error('mobile') <p class="mt-2 text-xs text-red-500">{{ $message }}</p> @enderror
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="vehicle" class="block text-xs font-semibold uppercase tracking-wider text-gray-500 dark:text-gray-400 mb-2">Select Vehicle</label>
+                                <select id="vehicle" name="vehicle" required 
+                                        class="w-full bg-white/50 dark:bg-black/20 border border-gray-200 dark:border-white/10 rounded-xl px-5 py-4 text-gray-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-brand-500/50 focus:border-brand-500 transition-all shadow-sm appearance-none [&>option]:text-gray-900">
+                                    <option value="" disabled selected>Choose your vehicle...</option>
+                                    <optgroup label="Hatchbacks & Sedans">
+                                        @foreach($vehicles['hatchbacks_sedans'] ?? [] as $vehicle)
+                                            <option value="{{ $vehicle }}" {{ old('vehicle') == $vehicle ? 'selected' : '' }}>{{ $vehicle }}</option>
+                                        @endforeach
+                                    </optgroup>
+                                    <optgroup label="SUVs & Crossovers">
+                                        @foreach($vehicles['suvs_crossovers'] ?? [] as $vehicle)
+                                            <option value="{{ $vehicle }}" {{ old('vehicle') == $vehicle ? 'selected' : '' }}>{{ $vehicle }}</option>
+                                        @endforeach
+                                    </optgroup>
+                                    <optgroup label="Commercial & Large">
+                                        @foreach($vehicles['commercial_large'] ?? [] as $vehicle)
+                                            <option value="{{ $vehicle }}" {{ old('vehicle') == $vehicle ? 'selected' : '' }}>{{ $vehicle }}</option>
+                                        @endforeach
+                                    </optgroup>
+                                </select>
+                                @error('vehicle') <p class="mt-2 text-xs text-red-500">{{ $message }}</p> @enderror
+                            </div>
+
+                            <div>
+                                <label for="description" class="block text-xs font-semibold uppercase tracking-wider text-gray-500 dark:text-gray-400 mb-2">Service Needed</label>
+                                <textarea id="description" name="description" rows="4" required 
+                                          class="w-full bg-white/50 dark:bg-black/20 border border-gray-200 dark:border-white/10 rounded-xl px-5 py-4 text-gray-900 dark:text-white placeholder-gray-400 dark:placeholder-gray-600 focus:outline-none focus:ring-2 focus:ring-brand-500/50 focus:border-brand-500 transition-all shadow-sm resize-none" placeholder="Describe the issue or service you need...">{{ old('description') }}</textarea>
+                                @error('description') <p class="mt-2 text-xs text-red-500">{{ $message }}</p> @enderror
+                            </div>
+
+                            <button type="submit" class="w-full py-4 rounded-xl text-sm font-bold uppercase tracking-wider text-white bg-gradient-to-r from-brand-600 to-brand-500 hover:from-brand-500 hover:to-cyan-400 shadow-[0_0_20px_rgba(16,185,129,0.3)] hover:shadow-[0_0_35px_rgba(16,185,129,0.5)] transition-all transform hover:-translate-y-1">
+                                Complete Booking
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+@endsection
